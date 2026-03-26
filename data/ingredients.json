@@ -1,0 +1,122 @@
+[
+  {
+    "id": "29d4dcc9-603c-4b82-9521-cd93bda964ba",
+    "name": "西红柿",
+    "category": "vegetable",
+    "quantity": 7,
+    "unit": "个",
+    "purchaseDate": "2026-03-22",
+    "shelfLifeDays": 7,
+    "expiryDate": "2026-03-29",
+    "createdAt": "2026-03-23T07:24:12.625Z",
+    "updatedAt": "2026-03-23T07:24:12.625Z"
+  },
+  {
+    "id": "ca7c364d-2470-40a9-901d-a7a8cec2693c",
+    "name": "鸡蛋",
+    "category": "other",
+    "quantity": 16,
+    "unit": "个",
+    "purchaseDate": "2026-03-15",
+    "shelfLifeDays": 30,
+    "expiryDate": "2026-04-14",
+    "createdAt": "2026-03-23T07:25:26.354Z",
+    "updatedAt": "2026-03-23T07:25:26.354Z"
+  },
+  {
+    "id": "35c23551-7b96-40df-81ff-92af1c52563c",
+    "name": "小米",
+    "category": "staple",
+    "quantity": 200,
+    "unit": "克",
+    "purchaseDate": "2025-03-01",
+    "shelfLifeDays": 365,
+    "expiryDate": "2026-03-01",
+    "createdAt": "2026-03-23T07:58:33.782Z",
+    "updatedAt": "2026-03-23T07:58:33.782Z"
+  },
+  {
+    "id": "1042046b-e527-4584-a0fd-a13a6bbaa2b2",
+    "name": "油面筋塞肉",
+    "category": "meat",
+    "quantity": 5,
+    "unit": "个",
+    "purchaseDate": "2026-02-14",
+    "shelfLifeDays": 60,
+    "expiryDate": "2026-04-15",
+    "createdAt": "2026-03-23T08:02:38.383Z",
+    "updatedAt": "2026-03-23T08:02:38.383Z"
+  },
+  {
+    "id": "aabeb77d-cb23-4f89-9a62-6ca210e360b9",
+    "name": "狮子头",
+    "category": "meat",
+    "quantity": 5,
+    "unit": "个",
+    "purchaseDate": "2026-02-15",
+    "shelfLifeDays": 60,
+    "expiryDate": "2026-04-16",
+    "createdAt": "2026-03-23T08:03:01.520Z",
+    "updatedAt": "2026-03-23T08:03:01.520Z"
+  },
+  {
+    "id": "03344c25-2cd8-427e-ac7e-e08a9fb74766",
+    "name": "青茄子",
+    "category": "vegetable",
+    "quantity": 1,
+    "unit": "个",
+    "purchaseDate": "2026-03-23",
+    "shelfLifeDays": 7,
+    "expiryDate": "2026-03-30",
+    "createdAt": "2026-03-23T08:04:53.227Z",
+    "updatedAt": "2026-03-23T08:04:53.227Z"
+  },
+  {
+    "id": "e9e67ec7-d205-40bf-b164-e1104c629c2a",
+    "name": "娃娃菜",
+    "category": "vegetable",
+    "quantity": 1,
+    "unit": "个",
+    "purchaseDate": "2026-03-23",
+    "shelfLifeDays": 5,
+    "expiryDate": "2026-03-28",
+    "createdAt": "2026-03-23T08:05:09.400Z",
+    "updatedAt": "2026-03-23T08:05:09.400Z"
+  },
+  {
+    "id": "ea446fb4-79ef-4950-8966-c698fa98b71b",
+    "name": "小南瓜",
+    "category": "vegetable",
+    "quantity": 1,
+    "unit": "个",
+    "purchaseDate": "2026-03-23",
+    "shelfLifeDays": 7,
+    "expiryDate": "2026-03-30",
+    "createdAt": "2026-03-23T08:05:22.175Z",
+    "updatedAt": "2026-03-23T08:05:22.175Z"
+  },
+  {
+    "id": "fe34eaff-c40e-405c-81a6-457523a231e3",
+    "name": "土豆",
+    "category": "vegetable",
+    "quantity": 2,
+    "unit": "个",
+    "purchaseDate": "2026-03-23",
+    "shelfLifeDays": 10,
+    "expiryDate": "2026-04-02",
+    "createdAt": "2026-03-23T08:05:42.642Z",
+    "updatedAt": "2026-03-23T08:05:42.642Z"
+  },
+  {
+    "id": "5c79e880-f27d-4c12-bb3e-719610fca8f2",
+    "name": "油麦菜",
+    "category": "vegetable",
+    "quantity": 1,
+    "unit": "个",
+    "purchaseDate": "2026-03-23",
+    "shelfLifeDays": 3,
+    "expiryDate": "2026-03-26",
+    "createdAt": "2026-03-23T08:05:51.742Z",
+    "updatedAt": "2026-03-23T08:05:51.742Z"
+  }
+]

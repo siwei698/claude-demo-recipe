@@ -1,0 +1,10 @@
+[
+  { "code": "vegetable", "name": "蔬菜", "icon": "🥬" },
+  { "code": "bean", "name": "豆制品", "icon": "🫘" },
+  { "code": "meat", "name": "肉类", "icon": "🥩" },
+  { "code": "aquatic", "name": "水产", "icon": "🐟" },
+  { "code": "seafood", "name": "海鲜", "icon": "🦐" },
+  { "code": "staple", "name": "主食", "icon": "🍚" },
+  { "code": "seasoning", "name": "调味品", "icon": "🧂" },
+  { "code": "other", "name": "其他", "icon": "📦" }
+]
